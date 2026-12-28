@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Import Studio | Roger Mark Ramos Delima</title>
+  <meta name="description" content="A desktop workspace for checking spreadsheet data before a database import.">
+  <link rel="icon" href="../assets/img/rd.svg">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <button class="menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation"><i class="bi bi-list"></i></button>
+  <aside id="sidebar">
+    <a class="brand" href="../index.html#hero"><b>RD</b> Roger Delima</a>
+    <nav aria-label="Main">
+      <a href="../index.html#hero"><i class="bi bi-house"></i>Home</a>
+      <a href="../index.html#about"><i class="bi bi-person"></i>About</a>
+      <a href="../index.html#skills"><i class="bi bi-code-slash"></i>Skills</a>
+      <a href="../index.html#work_experience"><i class="bi bi-briefcase"></i>Experience</a>
+      <a href="../index.html#education"><i class="bi bi-mortarboard"></i>Education</a>
+      <a href="../index.html#portfolio" aria-current="location"><i class="bi bi-grid"></i>Portfolio</a>
+      <a href="../index.html#contact"><i class="bi bi-envelope"></i>Contact</a>
+    </nav>
+    <a class="download" href="../Roger-Delima-Resume.pdf" download><i class="bi bi-download"></i> Download résumé</a>
+  </aside>
+  <main>
+    <article>
+      <a href="../index.html#portfolio">← All projects</a>
+      <div class="eyebrow">Desktop Software / Concept</div>
+      <h1>Data Import Studio</h1>
+      <p class="lead">A desktop workspace for checking spreadsheet data before a database import.</p>
+      <figure>
+        <img src="../assets/img/portfolio/data-import-studio.jpg" width="800" height="500" alt="Import preview interface showing Valid rows, Missing fields, Duplicates">
+        <figcaption>Interface illustration with sample data</figcaption>
+      </figure>
+      <h2>Proposed workflow</h2>
+      <p>An operator maps CSV headers to database columns and previews conversion errors. The importer would stage valid rows and export a correction sheet containing the invalid values and original row numbers.</p>
+      <h2>How to test the design</h2>
+      <p>A failed database write should roll back the batch. The operator could correct the file and retry without creating duplicate rows.</p>
+      <h2>Proposed technologies</h2>
+      <p>Java · SQL · PostgreSQL</p>
+      <a class="action" href="../projects/release-monitor.html">Next · Release Monitor →</a>
+    </article>
+  </main>
+  <footer>© Roger Mark Ramos Delima <span>Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> &amp; <a href="https://inboxforms.com">Inbox Forms</a></span></footer>
+</body>
+</html>

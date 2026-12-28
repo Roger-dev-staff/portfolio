@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Ticket Routing | Roger Mark Ramos Delima</title>
+  <meta name="description" content="A triage assistant that suggests a team for each incoming support request.">
+  <link rel="icon" href="../assets/img/rd.svg">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <button class="menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation"><i class="bi bi-list"></i></button>
+  <aside id="sidebar">
+    <a class="brand" href="../index.html#hero"><b>RD</b> Roger Delima</a>
+    <nav aria-label="Main">
+      <a href="../index.html#hero"><i class="bi bi-house"></i>Home</a>
+      <a href="../index.html#about"><i class="bi bi-person"></i>About</a>
+      <a href="../index.html#skills"><i class="bi bi-code-slash"></i>Skills</a>
+      <a href="../index.html#work_experience"><i class="bi bi-briefcase"></i>Experience</a>
+      <a href="../index.html#education"><i class="bi bi-mortarboard"></i>Education</a>
+      <a href="../index.html#portfolio" aria-current="location"><i class="bi bi-grid"></i>Portfolio</a>
+      <a href="../index.html#contact"><i class="bi bi-envelope"></i>Contact</a>
+    </nav>
+    <a class="download" href="../Roger-Delima-Resume.pdf" download><i class="bi bi-download"></i> Download résumé</a>
+  </aside>
+  <main>
+    <article>
+      <a href="../index.html#portfolio">← All projects</a>
+      <div class="eyebrow">AI Automation / Concept</div>
+      <h1>Support Ticket Routing</h1>
+      <p class="lead">A triage assistant that suggests a team for each incoming support request.</p>
+      <figure>
+        <img src="../assets/img/portfolio/support-ticket-routing.jpg" width="800" height="500" alt="Triage inbox interface showing Account access, Payments, Technical">
+        <figcaption>Interface illustration with sample data</figcaption>
+      </figure>
+      <h2>Proposed workflow</h2>
+      <p>A text classifier would use the ticket subject and description to suggest a queue. Agents could correct the suggestion and send ambiguous cases for manual review.</p>
+      <h2>How to test the design</h2>
+      <p>Evaluate routing accuracy by team on labeled tickets. Review low-confidence cases separately before enabling automatic assignment.</p>
+      <h2>Proposed technologies</h2>
+      <p>Python · NLP · PyTorch</p>
+      <a class="action" href="../projects/document-extraction.html">Next · Document Extraction →</a>
+    </article>
+  </main>
+  <footer>© Roger Mark Ramos Delima <span>Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> &amp; <a href="https://inboxforms.com">Inbox Forms</a></span></footer>
+</body>
+</html>

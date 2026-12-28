@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Assistant | Roger Mark Ramos Delima</title>
+  <meta name="description" content="A searchable handbook that answers employee questions with source references.">
+  <link rel="icon" href="../assets/img/rd.svg">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <button class="menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation"><i class="bi bi-list"></i></button>
+  <aside id="sidebar">
+    <a class="brand" href="../index.html#hero"><b>RD</b> Roger Delima</a>
+    <nav aria-label="Main">
+      <a href="../index.html#hero"><i class="bi bi-house"></i>Home</a>
+      <a href="../index.html#about"><i class="bi bi-person"></i>About</a>
+      <a href="../index.html#skills"><i class="bi bi-code-slash"></i>Skills</a>
+      <a href="../index.html#work_experience"><i class="bi bi-briefcase"></i>Experience</a>
+      <a href="../index.html#education"><i class="bi bi-mortarboard"></i>Education</a>
+      <a href="../index.html#portfolio" aria-current="location"><i class="bi bi-grid"></i>Portfolio</a>
+      <a href="../index.html#contact"><i class="bi bi-envelope"></i>Contact</a>
+    </nav>
+    <a class="download" href="../Roger-Delima-Resume.pdf" download><i class="bi bi-download"></i> Download résumé</a>
+  </aside>
+  <main>
+    <article>
+      <a href="../index.html#portfolio">← All projects</a>
+      <div class="eyebrow">AI Automation / Concept</div>
+      <h1>Knowledge Assistant</h1>
+      <p class="lead">A searchable handbook that answers employee questions with source references.</p>
+      <figure>
+        <img src="../assets/img/portfolio/knowledge-assistant.jpg" width="800" height="500" alt="Knowledge base interface showing Engineering, Operations, Onboarding">
+        <figcaption>Interface illustration with sample data</figcaption>
+      </figure>
+      <h2>Proposed workflow</h2>
+      <p>The service would retrieve handbook passages available to the signed-in employee and pass those passages to a language model. Answers would link to the relevant section so readers can verify the wording.</p>
+      <h2>How to test the design</h2>
+      <p>Test questions whose answers are missing or restricted. In both cases the assistant should explain that it lacks an accessible source.</p>
+      <h2>Proposed technologies</h2>
+      <p>LLMs · PostgreSQL · Node.js</p>
+      <a class="action" href="../projects/patient-management.html">Next · Patient Management →</a>
+    </article>
+  </main>
+  <footer>© Roger Mark Ramos Delima <span>Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> &amp; <a href="https://inboxforms.com">Inbox Forms</a></span></footer>
+</body>
+</html>

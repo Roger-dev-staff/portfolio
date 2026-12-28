@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editorial CMS | Roger Mark Ramos Delima</title>
+  <meta name="description" content="A publishing workspace for teams that need to review revisions before content goes live.">
+  <link rel="icon" href="../assets/img/rd.svg">
+  <link rel="stylesheet" href="../assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <button class="menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation"><i class="bi bi-list"></i></button>
+  <aside id="sidebar">
+    <a class="brand" href="../index.html#hero"><b>RD</b> Roger Delima</a>
+    <nav aria-label="Main">
+      <a href="../index.html#hero"><i class="bi bi-house"></i>Home</a>
+      <a href="../index.html#about"><i class="bi bi-person"></i>About</a>
+      <a href="../index.html#skills"><i class="bi bi-code-slash"></i>Skills</a>
+      <a href="../index.html#work_experience"><i class="bi bi-briefcase"></i>Experience</a>
+      <a href="../index.html#education"><i class="bi bi-mortarboard"></i>Education</a>
+      <a href="../index.html#portfolio" aria-current="location"><i class="bi bi-grid"></i>Portfolio</a>
+      <a href="../index.html#contact"><i class="bi bi-envelope"></i>Contact</a>
+    </nav>
+    <a class="download" href="../Roger-Delima-Resume.pdf" download><i class="bi bi-download"></i> Download résumé</a>
+  </aside>
+  <main>
+    <article>
+      <a href="../index.html#portfolio">← All projects</a>
+      <div class="eyebrow">Web Applications / Concept</div>
+      <h1>Editorial CMS</h1>
+      <p class="lead">A publishing workspace for teams that need to review revisions before content goes live.</p>
+      <figure>
+        <img src="../assets/img/portfolio/editorial-cms.jpg" width="800" height="500" alt="Content studio interface showing Drafts, In review, Scheduled">
+        <figcaption>Interface illustration with sample data</figcaption>
+      </figure>
+      <h2>Proposed workflow</h2>
+      <p>An editor opens a draft, compares it with the published version and schedules a release. A PHP API would store revisions separately from the public article. The Vue client would display changes side by side.</p>
+      <h2>How to test the design</h2>
+      <p>If two editors change a draft at once, the second save should show a comparison and preserve both versions.</p>
+      <h2>Proposed technologies</h2>
+      <p>CMS · PHP · Vue.js · PostgreSQL</p>
+      <a class="action" href="../projects/inventory-dashboard.html">Next · Inventory Dashboard →</a>
+    </article>
+  </main>
+  <footer>© Roger Mark Ramos Delima <span>Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> &amp; <a href="https://inboxforms.com">Inbox Forms</a></span></footer>
+</body>
+</html>
